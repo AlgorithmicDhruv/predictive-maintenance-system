@@ -107,8 +107,9 @@ predictive_maintenance/
 ## 🚀 How to Run
 
 ### 1. Clone the repository
-git clone https://github.com/your-username/predictive-maintenance.git
-cd predictive-maintenance
+git clone https://github.com/AlgorithmicDhruv/predictive-maintenance-system.git
+
+cd predictive-maintenance-system.git 
 
 ### 2. Install Dependencies
 pip install -r requirements.txt
