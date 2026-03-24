@@ -83,6 +83,7 @@ Based on the FD001 Test Set:
 
 ## 📂 Project Structure
 
+```
 predictive_maintenance/
 │
 ├── src/
@@ -96,6 +97,7 @@ predictive_maintenance/
 ├── README.md           # Documentation
 └── .gitignore          # Files to exclude from Git
 
+```
 ---
 
 ## 🛠️ Tech Stack
@@ -107,17 +109,19 @@ predictive_maintenance/
 ## 🚀 How to Run
 
 ### 1. Clone the repository
-git clone https://github.com/AlgorithmicDhruv/predictive-maintenance-system.git
 
+```bash
+git clone https://github.com/AlgorithmicDhruv/predictive-maintenance-system.git
 cd predictive-maintenance-system.git 
+```
 
 ### 2. Install Dependencies
+```bash
 pip install -r requirements.txt
+```
 
 ### 3. Run the Pipeline
+```bash
 python main.py
-
+```
 ---
-
-## ⚖️ License
-Distributed under the MIT License. See LICENSE for more information.
